@@ -1,1 +1,48 @@
-[]
+global_highlight_too_high:
+  metric_path: exposure.global_highlight_ratio
+  operator: ">"
+  threshold: 0.02
+  severity: medium
+  message: "Global highlight clipping ratio is high."
+
+global_shadow_too_high:
+  metric_path: exposure.global_shadow_ratio
+  operator: ">"
+  threshold: 0.05
+  severity: medium
+  message: "Global shadow clipping ratio is high."
+
+face_too_dark:
+  metric_path: exposure.face_l_mean
+  operator: "<"
+  threshold: 90
+  severity: medium
+  message: "Face brightness is low."
+
+face_highlight_too_high:
+  metric_path: exposure.face_highlight_ratio
+  operator: ">"
+  threshold: 0.02
+  severity: medium
+  message: "Face highlight clipping ratio is high."
+
+global_sharpness_low:
+  metric_path: sharpness.global_laplacian_var
+  operator: "<"
+  threshold: 80
+  severity: low
+  message: "Global sharpness is low."
+
+face_sharpness_low:
+  metric_path: sharpness.face_laplacian_var
+  operator: "<"
+  threshold: 80
+  severity: medium
+  message: "Face sharpness is low."
+
+eye_sharpness_low:
+  metric_path: eyes.eye_laplacian_mean
+  operator: "<"
+  threshold: 80
+  severity: high
+  message: "Eye sharpness is low."

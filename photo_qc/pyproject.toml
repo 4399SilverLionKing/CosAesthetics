@@ -1,0 +1,16 @@
+[project]
+name = "photo-qc"
+version = "0.1.0"
+description = "Deterministic image analysis engine for cosplay portrait photography."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mediapipe",
+    "numpy",
+    "opencv-python",
+    "pillow",
+    "pyyaml",
+]
+
+[tool.uv]
+package = false
